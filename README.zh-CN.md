@@ -1,11 +1,13 @@
 # gee-agent-skill
 
-![GEE agent closed-loop workflow](assets/images/gee-agent-closed-loop-hero.png)
+### 从地理空间问题，到可检查的 Earth Engine 工作流。
 
 <p align="center">
   <a href="./README.md">English</a> ·
   <a href="./README.zh-CN.md">简体中文</a> ·
-  <a href="https://github.com/Fwrog/gee-agent-skill">GitHub</a>
+  <a href="docs/how_to_start.md">Quick start</a> ·
+  <a href="docs/cli_reference.md">CLI reference</a> ·
+  <a href="docs/validation/hk_ndvi_product_intercomparison_v03.md">Validation report</a>
 </p>
 
 <p align="center">
@@ -97,7 +99,7 @@ gee-skill learning review-manifest <promotion-manifest.json> --json
 
 v0.3 的 `Golden` 状态以全年 CSV、年度 GeoTIFF 的 Google Drive 回读、本地 QA 和通过的 readiness audit 为依据；这是产品级一致性证据，不是 in-situ ground-truth accuracy。
 
-[![Public HLS/MODIS product intercomparison](outputs/hk_ndvi_product_validation_v03/figures/hk_v03_hls_vs_modis_hexbin.png)](docs/validation/hk_ndvi_product_intercomparison_v03.md)
+<p align="center"><a href="docs/validation/hk_ndvi_product_intercomparison_v03.md"><img src="outputs/hk_ndvi_product_validation_v03/figures/hk_v03_hls_vs_modis_hexbin.png" width="540" alt="HLS and MODIS NDVI product intercomparison"></a><br><sub>公开案例的实际输出：HLS / MODIS 产品一致性分析。</sub></p>
 
 ## 安全与结论边界
 

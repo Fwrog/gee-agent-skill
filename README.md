@@ -1,11 +1,13 @@
 # gee-agent-skill
 
-![GEE agent closed-loop workflow](assets/images/gee-agent-closed-loop-hero.png)
+### From a geospatial question to a reviewable Earth Engine workflow.
 
 <p align="center">
   <a href="./README.md">English</a> ·
   <a href="./README.zh-CN.md">简体中文</a> ·
-  <a href="https://github.com/Fwrog/gee-agent-skill">GitHub</a>
+  <a href="docs/how_to_start.md">Quick start</a> ·
+  <a href="docs/cli_reference.md">CLI reference</a> ·
+  <a href="docs/validation/hk_ndvi_product_intercomparison_v03.md">Validation report</a>
 </p>
 
 <p align="center">
@@ -97,7 +99,7 @@ Detailed status lives in the [capability matrix](docs/capability_matrix.md). The
 
 The v0.3 `Golden` status is grounded in full-year CSV and annual GeoTIFF Google Drive readback, local QA, and a passing readiness audit. It is product-level consistency evidence, not in-situ ground-truth accuracy.
 
-[![Public HLS/MODIS product intercomparison](outputs/hk_ndvi_product_validation_v03/figures/hk_v03_hls_vs_modis_hexbin.png)](docs/validation/hk_ndvi_product_intercomparison_v03.md)
+<p align="center"><a href="docs/validation/hk_ndvi_product_intercomparison_v03.md"><img src="outputs/hk_ndvi_product_validation_v03/figures/hk_v03_hls_vs_modis_hexbin.png" width="540" alt="HLS and MODIS NDVI product intercomparison"></a><br><sub>An actual output from the public HLS / MODIS product-intercomparison example.</sub></p>
 
 ## Safety And Claim Boundaries
 
